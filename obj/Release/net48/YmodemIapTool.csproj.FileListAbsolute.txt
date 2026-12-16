@@ -1,0 +1,10 @@
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\bin\Release\net48\YmodemIapTool.exe.config
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\bin\Release\net48\YmodemIapTool.exe
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\bin\Release\net48\YmodemIapTool.pdb
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.csproj.AssemblyReference.cache
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.GeneratedMSBuildEditorConfig.editorconfig
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.AssemblyInfoInputs.cache
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.AssemblyInfo.cs
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.csproj.CoreCompileInputs.cache
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.exe
+E:\ymodem-mi\mimoclaw_workspace\YmodemIapTool\obj\Release\net48\YmodemIapTool.pdb

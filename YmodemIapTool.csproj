@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>YmodemIapTool</RootNamespace>
+    <AssemblyName>YmodemIapTool</AssemblyName>
+    <AssemblyTitle>YMODEM 串口 IAP 升级上位机</AssemblyTitle>
+    <Product>YmodemIapTool</Product>
+    <Company>YmodemIapTool</Company>
+    <Description>基于 YMODEM 协议的串口 IAP 固件升级上位机</Description>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <!-- 无 VS 目标包也能编译 net48（仅编译期引用，不影响运行） -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
